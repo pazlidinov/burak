@@ -1,3 +1,5 @@
+
+console.log('ok')
 // TASK L: 
 
 // Shunday function yozing, u string qabul qilsin va 
@@ -8,10 +10,10 @@
 
 // masalani yechimi;
 
-function reverseSentence(mainString){
-    let words=mainString.split(" ");
-    return words.map((element) => element.split("").reverse().join("")).join(" ")    
-}
+// function reverseSentence(mainString){
+//     let words=mainString.split(" ");
+//     return words.map((element) => element.split("").reverse().join("")).join(" ")    
+// }
 
-const result= reverseSentence("we like coding!")
-console.log(result)
+// const result= reverseSentence("we like coding!")
+// console.log(result)
