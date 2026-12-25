@@ -1,3 +1,19 @@
+// TASK N:
+
+// Shunday function yozing, u string qabul qilsin va string palindrom 
+// yani togri oqilganda ham, orqasidan oqilganda ham bir hil oqiladigan 
+// soz ekanligini aniqlab boolean qiymat qaytarsin.
+
+// MASALAN: palindromCheck("dad") return true;  palindromCheck("son") return false;
+
+// masalani yechimi;
+
+function palindromCheck(mainString: string) {
+    return mainString == mainString.split('').reverse().join('') ? true : false
+}
+
+console.log(palindromCheck("kiyik"))
+
 
 // TASK M: 
 
@@ -9,18 +25,18 @@
 
 // masalani yechimi;
 
-function getSquareNumbers(mainArray: number[]) {
-    const newArray = []
-    for (const item of mainArray) {
-        const obj = {
-            number: item,
-            square: item * item,
-        }
-        newArray.push(obj)
-    }
-    return newArray
-}
-console.log(getSquareNumbers([1, 2, 3]))
+// function getSquareNumbers(mainArray: number[]) {
+//     const newArray = []
+//     for (const item of mainArray) {
+//         const obj = {
+//             number: item,
+//             square: item * item,
+//         }
+//         newArray.push(obj)
+//     }
+//     return newArray
+// }
+// console.log(getSquareNumbers([1, 2, 3]))
 
 
 
