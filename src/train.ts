@@ -1,3 +1,16 @@
+/** Project Standarts:
+ * -Logging standarts
+ * -Naming standarts
+ *      function, method, variable => Camel
+ *      class => Pascal
+ *      folder => Kabab
+ *      css => Snake
+ * -Error handling
+ * 
+ */
+
+
+
 // TASK N:
 
 // Shunday function yozing, u string qabul qilsin va string palindrom 
