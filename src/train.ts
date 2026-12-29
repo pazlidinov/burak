@@ -16,6 +16,25 @@
  * RCP...
  */
 
+// TASK O:
+
+// Shunday function yozing va u har xil qiymatlardan iborat array qabul qilsin.
+// Va array ichidagi sonlar yig'indisini hisoblab chiqgan javobni qaytarsin
+
+// MASALAN: calculateSumOfNumbers([10, "10", {son: 10}, true, 35]); return 45
+
+// Yuqoridagi misolda array tarkibida faqatgina ikkita yagona son mavjud bular 10 hamda 35
+// Qolganlari nested bo'lib yoki type'lari number emas.
+
+// masalani yechimi:
+function calculateSumOfNumbers(mainArray: Array<unknown>): number {
+    return mainArray
+        .filter((item): item is number => typeof item === "number")
+        .reduce((result, item) => result + item, 0);
+}
+
+console.log(calculateSumOfNumbers([10, "10", { son: 10 }, true, 35]))
+
 // TASK N:
 
 // Shunday function yozing, u string qabul qilsin va string palindrom 
@@ -26,11 +45,11 @@
 
 // masalani yechimi;
 
-function palindromCheck(mainString: string) {
-    return mainString == mainString.split('').reverse().join('') ? true : false
-}
+// function palindromCheck(mainString: string) {
+//     return mainString == mainString.split('').reverse().join('') ? true : false
+// }
 
-console.log(palindromCheck("kiyik"))
+// console.log(palindromCheck("kiyik"))
 
 
 // TASK M: 
