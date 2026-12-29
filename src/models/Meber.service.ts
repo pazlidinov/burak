@@ -19,6 +19,7 @@ class MemberService {
         try {  // const result = await this.memberModel.create(input)
             const tempResult = new this.memberModel(input);
             const result = await tempResult.save()
+            result.memberPassword=""
             console.log('Passed here')
             return result
         } catch (err) {

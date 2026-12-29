@@ -12,8 +12,8 @@ export interface Member {
     memberDesc?: string;
     memberImage?: string;
     memberPaints?: string;
-    createAt: Date;
-    updateAt: Date;
+    createdAt: Date;
+    updatedAt: Date;
 }
 export interface MemberInput {
     memberType?: MemberType;
