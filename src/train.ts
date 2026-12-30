@@ -1,3 +1,16 @@
+// TASK P:
+
+// Parametr sifatida yagona object qabul qiladigan function yozing.
+// Qabul qilingan objectni nested array sifatida convert qilib qaytarsin
+
+// MASALAN: objectToArray( {a: 10, b: 20}) return [['a', 10], ['b', 20]]
+
+// masalani yechimi:
+function objectToArray(mainObject: object) {
+    return Object.entries(mainObject)
+}
+console.log(objectToArray({ a: 10, b: 20 }))
+
 /** Project Standarts:
  * -Logging standarts
  * -Naming standarts
@@ -6,7 +19,7 @@
  *      folder => Kabab
  *      css => Snake
  * -Error handling
- * 
+ *
  */
 
 /**
@@ -27,13 +40,13 @@
 // Qolganlari nested bo'lib yoki type'lari number emas.
 
 // masalani yechimi:
-function calculateSumOfNumbers(mainArray: Array<unknown>): number {
-    return mainArray
-        .filter((item): item is number => typeof item === "number")
-        .reduce((result, item) => result + item, 0);
-}
+// function calculateSumOfNumbers(mainArray: Array<unknown>): number {
+//     return mainArray
+//         .filter((item): item is number => typeof item === "number")
+//         .reduce((result, item) => result + item, 0);
+// }
 
-console.log(calculateSumOfNumbers([10, "10", { son: 10 }, true, 35]))
+// console.log(calculateSumOfNumbers([10, "10", { son: 10 }, true, 35]))
 
 // TASK N:
 
