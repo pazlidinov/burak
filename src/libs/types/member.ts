@@ -26,3 +26,8 @@ export interface MemberInput {
     memberImage?: string;
     memberPaints?: string
 }
+
+export interface LoginInput {
+    memberNick: string;
+    memberPassword: string;
+}
