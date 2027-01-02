@@ -14,7 +14,7 @@ restaurantContraoller.goHome = (req: Request, res: Response) => {
         //Logic
         //Service model
         //...
-        res.send('Home page')
+        res.render('home')
     } catch (err) {
         console.log("Error goHome: ", err)
     }
@@ -22,7 +22,7 @@ restaurantContraoller.goHome = (req: Request, res: Response) => {
 restaurantContraoller.getSignup = (req: Request, res: Response) => {
     try {
         console.log("getSignup")
-        res.send('Signup page')
+        res.render('signup')
     } catch (err) {
         console.log("Error getSignup: ", err)
     }
@@ -30,7 +30,7 @@ restaurantContraoller.getSignup = (req: Request, res: Response) => {
 restaurantContraoller.getLogin = (req: Request, res: Response) => {
     try {
         console.log("getLogin")
-        res.send('Login page')
+        res.render('login')
         // send, json, redirect, end render
     } catch (err) {
         console.log("Error getLogin: ", err)
