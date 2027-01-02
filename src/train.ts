@@ -1,3 +1,22 @@
+// TASK Q:
+
+// Shunday function yozing, u 2 ta parametrga ega bo'lib
+// birinchisi object, ikkinchisi string bo'lsin.
+// Agar qabul qilinayotgan ikkinchi string, objectning
+// biror bir propertysiga mos kelsa, 'true', aks holda mos kelmasa 'false' qaytarsin.
+
+// MASALAN: hasProperty({ name: "BMW", model: "M3" }, "model"); return true;
+// Ushbu misolda, 'model' string, objectning propertysiga mos kelganligi uchun 'true' natijani qaytarmoqda
+
+// masalani yechimi:
+function hasProperty(mainObject:object, mainString:string){
+    return Object.entries(mainObject).some(item=>item.includes(mainString))
+}
+
+console.log(hasProperty({ name: "BMW", model: "M3" }, "model"))
+
+
+
 // TASK P:
 
 // Parametr sifatida yagona object qabul qiladigan function yozing.
@@ -6,10 +25,10 @@
 // MASALAN: objectToArray( {a: 10, b: 20}) return [['a', 10], ['b', 20]]
 
 // masalani yechimi:
-function objectToArray(mainObject: object) {
-    return Object.entries(mainObject)
-}
-console.log(objectToArray({ a: 10, b: 20 }))
+// function objectToArray(mainObject: object) {
+//     return Object.entries(mainObject)
+// }
+// console.log(objectToArray({ a: 10, b: 20 }))
 
 /** Project Standarts:
  * -Logging standarts
